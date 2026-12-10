@@ -8,7 +8,7 @@ public class Main {
 
         Scanner scanner = new Scanner(System.in);
 
-        System.out.printf("Digite um numero: ");
+        System.out.printf("Digite um numero natural: ");
         int n = scanner.nextInt();
 
         switch (n) {
