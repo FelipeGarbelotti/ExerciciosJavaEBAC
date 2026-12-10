@@ -32,6 +32,8 @@ public class Main {
             default:
                 System.out.println("Você digitou um número maior que 5");
 
+
         }
+    scanner.close();
     }
 }
