@@ -12,6 +12,11 @@ public class Main {
         int resultado = numero == 25 ? numero : 25;
         System.out.println(resultado);
 
+        int a = 10;
+        int b = 20;
+        String compara = a > b ? "A é maior" : (a==b ? "A e B são iguais" : "B é maior");
+
+        System.out.println(compara);
 
     }
 }
